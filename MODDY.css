@@ -1,54 +1,43 @@
 
-/* MODD BLACK & NEON RED */
-:root {
-  --modd-red: #ff1238;
-  --modd-black: #080808;
-  --modd-dark: #151515;
+/* =================================
+   MODD CUSTOM XBOX ONE SKIN
+   BLACK / NEON RED
+================================= */
+
+.controller.xbox {
+    filter: drop-shadow(0 0 8px #ff1238)
+            drop-shadow(0 0 18px rgba(255,18,56,.55));
 }
 
-* {
-  box-sizing: border-box;
+/* DARK CONTROLLER PARTS */
+.controller.xbox .button,
+.controller.xbox .face,
+.controller.xbox .stick,
+.controller.xbox .bumper,
+.controller.xbox .trigger {
+    filter: grayscale(1) brightness(.38) contrast(1.5);
 }
 
-body {
-  background: transparent !important;
+/* RED PRESSED BUTTONS */
+.controller.xbox .button.pressed,
+.controller.xbox .face.pressed,
+.controller.xbox .stick.pressed,
+.controller.xbox .bumper.pressed,
+.controller.xbox .trigger.pressed {
+    filter: sepia(1) saturate(8) hue-rotate(310deg)
+            brightness(1.4) !important;
 }
 
-.controller {
-  background: transparent !important;
-  filter:
-    drop-shadow(0 0 8px rgba(255,18,56,.65))
-    drop-shadow(0 0 20px rgba(255,18,56,.25));
+/* NEON DETAILS */
+.controller.xbox .button.pressed,
+.controller.xbox .face.pressed,
+.controller.xbox .bumper.pressed,
+.controller.xbox .trigger.pressed {
+    box-shadow: 0 0 8px #ff1238,
+                0 0 18px #ff1238 !important;
 }
 
-/* Main controller surfaces */
-.controller .face,
-.controller .front,
-.controller .body,
-.controller .bumper,
-.controller .trigger,
-.controller .stick {
-  background-color: var(--modd-black) !important;
-  border-color: var(--modd-red) !important;
-}
-
-/* Buttons */
-.controller .button {
-  background-color: var(--modd-dark) !important;
-  border-color: var(--modd-red) !important;
-}
-
-/* Press animations */
-.controller .button.pressed,
-.controller .trigger.pressed,
-.controller .bumper.pressed {
-  background: var(--modd-red) !important;
-  box-shadow: 0 0 8px var(--modd-red),
-              0 0 20px var(--modd-red) !important;
-}
-
-/* Analog sticks */
-.controller .stick.pressed {
-  background: var(--modd-red) !important;
-  box-shadow: 0 0 14px var(--modd-red);
+/* TRANSPARENT BACKGROUND */
+html, body {
+    background: transparent !important;
 }
