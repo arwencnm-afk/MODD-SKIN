@@ -1,0 +1,32 @@
+
+/* MODD CUSTOM XBOX SKIN */
+:root {
+  --modd-red: #ff1238;
+  --modd-dark: #090909;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: transparent !important;
+}
+
+.controller {
+  filter: drop-shadow(0 0 12px rgba(255, 18, 56, .45));
+}
+
+.controller .face,
+.controller .bumper,
+.controller .trigger,
+.controller .stick {
+  border-color: var(--modd-red) !important;
+}
+
+.controller .button.pressed,
+.controller .trigger.pressed,
+.controller .bumper.pressed {
+  background: var(--modd-red) !important;
+  box-shadow: 0 0 18px var(--modd-red);
+}
