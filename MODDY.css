@@ -1,8 +1,9 @@
 
-/* MODD CUSTOM XBOX SKIN */
+/* MODD BLACK & NEON RED */
 :root {
   --modd-red: #ff1238;
-  --modd-dark: #090909;
+  --modd-black: #080808;
+  --modd-dark: #151515;
 }
 
 * {
@@ -14,19 +15,40 @@ body {
 }
 
 .controller {
-  filter: drop-shadow(0 0 12px rgba(255, 18, 56, .45));
+  background: transparent !important;
+  filter:
+    drop-shadow(0 0 8px rgba(255,18,56,.65))
+    drop-shadow(0 0 20px rgba(255,18,56,.25));
 }
 
+/* Main controller surfaces */
 .controller .face,
+.controller .front,
+.controller .body,
 .controller .bumper,
 .controller .trigger,
 .controller .stick {
+  background-color: var(--modd-black) !important;
   border-color: var(--modd-red) !important;
 }
 
+/* Buttons */
+.controller .button {
+  background-color: var(--modd-dark) !important;
+  border-color: var(--modd-red) !important;
+}
+
+/* Press animations */
 .controller .button.pressed,
 .controller .trigger.pressed,
 .controller .bumper.pressed {
   background: var(--modd-red) !important;
-  box-shadow: 0 0 18px var(--modd-red);
+  box-shadow: 0 0 8px var(--modd-red),
+              0 0 20px var(--modd-red) !important;
+}
+
+/* Analog sticks */
+.controller .stick.pressed {
+  background: var(--modd-red) !important;
+  box-shadow: 0 0 14px var(--modd-red);
 }
