@@ -1,43 +1,59 @@
 
 /* =================================
-   MODD CUSTOM XBOX ONE SKIN
+   MODD CUSTOM XBOX SKIN
    BLACK / NEON RED
 ================================= */
 
-.controller.xbox {
-    filter: drop-shadow(0 0 8px #ff1238)
-            drop-shadow(0 0 18px rgba(255,18,56,.55));
+html, body {
+    background: transparent !important;
+    margin: 0;
+    overflow: hidden;
 }
 
-/* DARK CONTROLLER PARTS */
+.controller.xbox {
+    filter:
+        drop-shadow(0 0 5px rgba(255, 18, 56, .9))
+        drop-shadow(0 0 14px rgba(255, 18, 56, .55));
+}
+
+/* DARK PARTS */
 .controller.xbox .button,
 .controller.xbox .face,
 .controller.xbox .stick,
 .controller.xbox .bumper,
 .controller.xbox .trigger {
-    filter: grayscale(1) brightness(.38) contrast(1.5);
+    filter: grayscale(1) brightness(.35) contrast(1.4);
+    transition: filter .08s ease, box-shadow .08s ease;
 }
 
-/* RED PRESSED BUTTONS */
+/* PRESSED RED */
 .controller.xbox .button.pressed,
 .controller.xbox .face.pressed,
 .controller.xbox .stick.pressed,
 .controller.xbox .bumper.pressed,
 .controller.xbox .trigger.pressed {
-    filter: sepia(1) saturate(8) hue-rotate(310deg)
-            brightness(1.4) !important;
+    filter:
+        sepia(1) saturate(9) hue-rotate(310deg)
+        brightness(1.5) !important;
+
+    box-shadow:
+        0 0 6px #ff1238,
+        0 0 14px #ff1238,
+        0 0 24px rgba(255,18,56,.9) !important;
 }
 
-/* NEON DETAILS */
-.controller.xbox .button.pressed,
-.controller.xbox .face.pressed,
-.controller.xbox .bumper.pressed,
-.controller.xbox .trigger.pressed {
-    box-shadow: 0 0 8px #ff1238,
-                0 0 18px #ff1238 !important;
+/* STICK GLOW */
+.controller.xbox .stick.pressed {
+    outline: 2px solid #ff1238;
+    border-radius: 50%;
 }
 
-/* TRANSPARENT BACKGROUND */
-html, body {
-    background: transparent !important;
+/* CONTROLLER OUTLINE */
+.controller.xbox {
+    outline-color: #ff1238;
+}
+
+/* TRANSPARENT OBS */
+* {
+    background-color: transparent;
 }
