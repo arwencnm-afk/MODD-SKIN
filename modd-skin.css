@@ -1,0 +1,48 @@
+/* Gotik Yazı Tipi (MODD yazısı için) */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+
+body {
+    background-color: rgba(0, 0, 0, 0);
+    margin: 0px auto;
+    overflow: hidden;
+}
+
+/* 1. ANA GÖVDE: MAT SİYAH & NEON PEMBE PARLAMA */
+.controller.xbox {
+    position: relative;
+    filter: contrast(1.25) brightness(0.75) drop-shadow(0 0 14px rgba(255, 0, 128, 0.7));
+}
+
+/* 2. ÜST ORTA "MODD" GOTİK YAZISI */
+.controller.xbox::before {
+    content: "MO  DD";
+    font-family: 'UnifrakturMaguntia', Georgia, serif;
+    font-size: 46px;
+    letter-spacing: 3px;
+    color: #ffffff;
+    position: absolute;
+    top: 158px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 12;
+    pointer-events: none;
+    white-space: pre;
+    -webkit-text-stroke: 1.5px #0a0a0a;
+    text-shadow:
+        0 2px 0 #000000,
+        0 0 8px #ffffff,
+        0 0 16px #ff007f;
+}
+
+/* 3. ÖZEL DETAYLAR: GÜMÜŞ ZİNCİR, SİBER-ŞEYTAN ARMASI & PEMBE GRAFİTİ ÇİZGİLERİ */
+.controller.xbox::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 750px;
+    height: 630px;
+    z-index: 11;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 750 630'><defs><filter id='glow'><feGaussianBlur stdDeviation='3'
