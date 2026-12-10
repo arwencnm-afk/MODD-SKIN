@@ -3,3 +3,7 @@
     background-size: 115% !important;
     background-position: calc(50% + 10px) -4px !important;
 }
+
+.controller.xbox .sticks {
+    transform: translate(10px, -24px) !important;
+}
