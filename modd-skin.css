@@ -1,19 +1,19 @@
-.controller.xbox {
-  background: transparent;
+.controller {
+    background-image: url("https://raw.githubusercontent.com/arwencnm-afk/MODD-SKIN/main/modd-skin.svg") !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
 }
 
-.controller.xbox .body {
-  background: url("https://cdn.jsdelivr.net/gh/arwencnm-afk/MODD-SKIN@main/modd-tasar%C4%B1m.svg") no-repeat center center / contain;
+.controller .base {
+    opacity: 0 !important;
 }
 
-.controller.xbox .button.pressed,
-.controller.xbox .bumper.pressed,
-.controller.xbox .trigger.pressed {
-  filter: drop-shadow(0 0 8px rgba(255, 45, 149, 0.85));
-  transform: scale(0.96);
-  transition: transform 80ms ease, filter 80ms ease;
+.controller .sticks,
+.controller .dpad,
+.controller .buttons {
+    mix-blend-mode: screen;
 }
+```
 
-.controller.xbox .stick.pressed {
-  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.75));
-}
+`modd-skin.css` dosyasını açtıktan sonra Gamepad Viewer'da görünüm nasıl geliyor? Takılırsanız ekran görüntüsünü paylaşabilirsiniz.
