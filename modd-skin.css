@@ -1,12 +1,3 @@
 .controller.xbox {
-    background-image: url("https://arwencnm-afk.github.io/MODD-SKIN/modd-oni.svg?v=1") !important;
-    background-size: contain !important;
-    background-position: center !important;
-    background-repeat: no-repeat !important;
-}
-
-.controller.xbox .abxy {
-    position: relative !important;
-    z-index: 5 !important;
-    transform: translate(0px, 0px) !important;
+  background-image: url("https://arwencnm-afk.github.io/MODD-SKIN/modd-oni.svg?v=2") !important;
 }
