@@ -1,4 +1,5 @@
 .controller.xbox {
-    background: url(base.svg) no-repeat center center;
-    background-size: contain;
+    background: url(base.svg) no-repeat;
+    background-size: 112%;
+    background-position: center 25px;
 }
