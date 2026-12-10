@@ -1,6 +1,11 @@
 .controller.xbox {
     background-image: url("https://arwencnm-afk.github.io/MODD-SKIN/modd-oni.svg?v=1") !important;
-    background-size: 121% auto !important;
-    background-position: calc(50% - 2px) -3px !important;
+    background-size: 119% auto !important;
+    background-position: calc(47% + 4px) -3px !important;
     background-repeat: no-repeat !important;
+}
+
+.controller.xbox .abxy,
+.controller.xbox .button {
+    z-index: 5 !important;
 }
