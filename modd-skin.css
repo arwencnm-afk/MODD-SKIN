@@ -1,16 +1,19 @@
 .controller.xbox {
-    background-image: url("https://arwencnm-afk.github.io/MODD-SKIN/modd-oni.svg?v=1") !important;
-    background-size: 119% auto !important;
-    background-position: calc(47% + 8px) 12px !important;
-    background-repeat: no-repeat !important;
+  background: transparent;
 }
 
-.controller.xbox .abxy {
-    position: relative !important;
-    z-index: 5 !important;
-    transform: translate(8px, 6px) !important;
+.controller.xbox .body {
+  background: url("https://cdn.jsdelivr.net/gh/arwencnm-afk/MODD-SKIN@main/modd-tasar%C4%B1m.svg") no-repeat center center / contain;
 }
 
-.controller.xbox .button {
-    z-index: 5 !important;
+.controller.xbox .button.pressed,
+.controller.xbox .bumper.pressed,
+.controller.xbox .trigger.pressed {
+  filter: drop-shadow(0 0 8px rgba(255, 45, 149, 0.85));
+  transform: scale(0.96);
+  transition: transform 80ms ease, filter 80ms ease;
+}
+
+.controller.xbox .stick.pressed {
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.75));
 }
