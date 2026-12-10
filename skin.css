@@ -1,17 +1,15 @@
-.controller.xbox {
-    background: url("https://cdn.jsdelivr.net/gh/arwencnm-afk/MODD-SKIN@main/base.svg") no-repeat !important;
-    background-size: 115% !important;
-    background-position: calc(50% + 10px) -4px !important;
+/* Tetik alanı (LT / RT) */
+.controller.xbox .triggers {
+  filter: drop-shadow(0 0 8px rgba(255, 45, 149, 0.45));
 }
 
-.controller.xbox .stick.left {
-    transform: translate(12px, -18px) !important;
+.controller.xbox .trigger {
+  background: linear-gradient(180deg, #ff2d95 0%, #7a1247 100%);
+  opacity: 0.9;
 }
 
-.controller.xbox .stick.right {
-    transform: translate(4px, -24px) !important;
-}
-
-.controller.xbox .abxy {
-    transform: translate(0px, -21px) !important;
+/* Omuz / Bumper alanı (LB / RB) */
+.controller.xbox .bumper {
+  background-color: #ff2d95;
+  border-radius: 6px;
 }
