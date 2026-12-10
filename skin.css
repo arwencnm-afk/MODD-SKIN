@@ -1,15 +1,102 @@
-/* Tetik alanı (LT / RT) */
+/* ==========================================================================
+   MODD-SKIN - Xbox Controller Custom CSS
+   ========================================================================== */
+
+.controller.xbox {
+  position: relative;
+  background: transparent no-repeat center / contain;
+}
+
+/* Ana gövde: base.jpg görseli */
+.controller.xbox .body {
+  background: url("https://cdn.jsdelivr.net/gh/arwencnm-afk/MODD-SKIN@main/base.jpg") no-repeat center / contain;
+}
+
+/* Sol ve Sağ Tetikler (LT / RT) - Yukarı taşan beyaz parçayı hizalama ve tema */
 .controller.xbox .triggers {
   filter: drop-shadow(0 0 8px rgba(255, 45, 149, 0.45));
 }
 
 .controller.xbox .trigger {
-  background: linear-gradient(180deg, #ff2d95 0%, #7a1247 100%);
+  background: linear-gradient(180deg, #ff2d95 0%, #6e103e 70%, #161616 100%);
+  border: 1px solid rgba(255, 45, 149, 0.55);
+  border-radius: 10px;
+  opacity: 0.92;
+  transition: transform 0.08s ease, filter 0.08s ease, opacity 0.08s ease;
+}
+
+/* Sağ üstte yukarı kaçan beyaz tetik parçasını gövde üstüne çekme */
+.controller.xbox .trigger.right {
+  transform: translate(-18px, 34px) scale(0.88);
+}
+
+/* Sol üst tetik hizalaması */
+.controller.xbox .trigger.left {
+  transform: translate(18px, 34px) scale(0.88);
+}
+
+/* Tetik basıldığında parlama */
+.controller.xbox .trigger.active {
+  filter: drop-shadow(0 0 12px rgba(255, 45, 149, 0.95));
+  opacity: 1;
+}
+
+/* Sol ve Sağ Omuz / Bumper Tuşları (LB / RB) */
+.controller.xbox .bumper {
+  background: linear-gradient(180deg, #2a1020 0%, #ff2d95 100%);
+  border: 1px solid rgba(255, 110, 180, 0.5);
+  border-radius: 8px;
   opacity: 0.9;
 }
 
-/* Omuz / Bumper alanı (LB / RB) */
-.controller.xbox .bumper {
+.controller.xbox .bumper.pressed {
+  background: #ff2d95;
+  box-shadow: 0 0 12px rgba(255, 45, 149, 0.9);
+  opacity: 1;
+}
+
+/* Alttaki pembe/sarı merkez veya guide alanı */
+.controller.xbox .back,
+.controller.xbox .start,
+.controller.xbox .guide {
+  background: radial-gradient(circle, #ff2d95 0%, #3a0922 85%);
+  border: 1px solid rgba(255, 140, 200, 0.55);
+  box-shadow: 0 0 10px rgba(255, 45, 149, 0.45);
+}
+
+/* Analog Çubuklar (Sol / Sağ Stick) */
+.controller.xbox .stick {
+  background: radial-gradient(circle at 35% 35%, #3a1428 0%, #111111 75%);
+  border: 2px solid rgba(255, 45, 149, 0.75);
+  box-shadow: 0 0 10px rgba(255, 45, 149, 0.35);
+}
+
+.controller.xbox .stick.pressed {
+  border-color: #ff6ec7;
+  box-shadow: 0 0 14px rgba(255, 45, 149, 0.95);
+}
+
+/* ABXY Tuşları */
+.controller.xbox .abxy .button {
+  background: rgba(20, 20, 24, 0.88);
+  border: 2px solid rgba(255, 45, 149, 0.55);
+  color: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 45, 149, 0.25);
+}
+
+.controller.xbox .abxy .button.pressed {
+  background: #ff2d95;
+  border-color: #ff9ed8;
+  box-shadow: 0 0 14px rgba(255, 45, 149, 0.95);
+}
+
+/* D-Pad */
+.controller.xbox .dpad .face {
+  background-color: #1c141a;
+  border: 1px solid rgba(255, 45, 149, 0.45);
+}
+
+.controller.xbox .dpad .face.pressed {
   background-color: #ff2d95;
-  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(255, 45, 149, 0.85);
 }
