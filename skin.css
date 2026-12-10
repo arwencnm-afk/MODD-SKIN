@@ -7,3 +7,7 @@
 .controller.xbox .sticks {
     transform: translate(10px, -24px) !important;
 }
+
+.controller.xbox .abxy {
+    transform: translate(0px, -14px) !important;
+}
