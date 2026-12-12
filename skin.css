@@ -5,11 +5,21 @@
 }
 
 .controller.xbox .stick.left {
+    background: url("https://cdn.jsdelivr.net/gh/arwencnm-afk/MODD-SKIN@main/left-stick.png") no-repeat center / contain !important;
     transform: translate(12px, -18px) !important;
+    width: 60px !important;
+    height: 60px !important;
+    border: none !important;
+    border-radius: 50% !important;
 }
 
 .controller.xbox .stick.right {
+    background: url("https://cdn.jsdelivr.net/gh/arwencnm-afk/MODD-SKIN@main/right-stick.png") no-repeat center / contain !important;
     transform: translate(4px, -24px) !important;
+    width: 60px !important;
+    height: 60px !important;
+    border: none !important;
+    border-radius: 50% !important;
 }
 
 .controller.xbox .abxy {
